@@ -112,7 +112,7 @@ docker run -d \
     -e MYSQL_PASSWORD=admin \
     -e MYSQL_DB=mydb \
     -p 5000:5000 \
-    flaskapp:latest
+    <container-name>:latest
 
 ```
 
